@@ -1,0 +1,90 @@
+<!DOCTYPE HTML>
+
+<html lang="en">
+
+	<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Way To Contact Me :: Contact</title>
+
+	<link rel="stylesheet" href="style.css">
+
+	<meta charset="utf-8">
+
+	</head>
+
+	<body>
+		<header>
+		
+		<h1>Kevin Pham's Personal Portfolio</h1>
+		<div class="blue-line-style">
+			<p>Cloud Computing · Software Development</p>
+		</div>
+		
+		</header>
+		<div class="page-layout">
+		<div class="sidebar">
+		
+			<h2>Navigation Menu</h2>
+			
+			<nav>
+			<a href="index.html">Home</a>  &nbsp;
+			<a href="about.html">About</a> &nbsp;
+			<a href="projects.html">Projects</a> &nbsp;
+			<a href="contact.html">Contact</a> 
+			</nav>
+			<br><br>
+			<img src="images/ProfilePic.jpg" alt="Profile Picture Of Me" width="130">
+			<br><br>
+			<h2>Time Display Button</h2>
+			<button type="button"
+			onclick="document.getElementById('demo').innerHTML = Date()">
+Click me to display Date and Time.</button>
+
+			<p id="demo"></p>
+
+		</div>
+		<main class="main-content">
+			<h2>Way To Contact Me</h2>
+			<section id="contact-link">
+			<div class="info-card">
+				<h2>Get In Touch With Me</h2>
+					<h3>Contact:</h3>
+					<div id="contact">
+					<p>DM me through these links here:</p>
+					Linkedln: <a href="https://www.linkedin.com/in/kevin-pham-94013a280">@kevin-pham-94013a280</a><br> 
+					Gmail: <a href="mailto:kevinxpham.dev@gmail.com">kevinxpham.dev@gmail.com</a><br> 
+					GitHub: <a href="https://github.com/kpham12-hash">@kpham12-hash</a><br><br> 
+					</div>
+			</div>
+			</section>
+			
+			<section>
+				<div class="form-card">
+				<h2>Contact Form</h2>
+				<div id="form">
+				<p>If you have any questions about anything, please don't hesitate and reach out to me</p>
+				<p><b>Required fields are marked with an asterick *</b></p>
+				</div>
+				<form>
+					<label for="name">*Name:</label>
+					<input type="text" id="name" name="name" required="required"><br><br>
+					<label for="email">*Email:</label>
+					<input type="email" id="email" name="email" required="required"><br><br>
+					<label for="subject">*Subject:</label>
+					<input type="text" id="subject" name="subject" required="required"><br><br>
+					<label for="message">Message:</label>
+					<textarea id="message" name="message" rows="10" cols="20" ></textarea><br><br>
+					<input type="submit" value="submit">
+				</form>
+				</div>
+			</section>
+		</main>
+		</div>
+		<footer>
+		<div id="footer">
+		<small><i>Copyright © 2026 Kevin Pham's Personal Professional Portfolio<br><br>
+		Email at <a href="mailto:kevinxpham.dev@gmail.com">kevinxpham.dev@gmail.com</a></i></small>
+		</div>
+		</footer>
+	</body>
+</html>
